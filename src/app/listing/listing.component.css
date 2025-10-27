@@ -1,0 +1,50 @@
+.listing-container {
+  flex: 1;
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 8px rgba(0,0,0,0.1);
+}
+
+.results-text {
+  margin-bottom: 15px;
+  font-weight: 500;
+}
+
+.rewards-grid {
+  display: flex;
+  /* grid-template-columns: repeat(auto-fill, minmax(180px, 2fr)); */
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.card {
+  text-align: center;
+  background: #fafafa;
+  border-radius: 10px;
+  box-shadow: 0 0 5px rgba(0,0,0,0.1);
+  padding: 15px;
+  transition: transform 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+}
+
+.card img {
+  width: 100px;
+  height: 100px;
+  object-fit: contain;
+  margin-bottom: 10px;
+}
+
+.card h4 {
+  font-size: 15px;
+  margin-bottom: 5px;
+}
+
+.card p {
+  color: #666;
+  font-size: 14px;
+}

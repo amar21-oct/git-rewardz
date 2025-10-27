@@ -1,0 +1,11 @@
+<div class="listing-container">
+  <p class="results-text">{{ filteredRewards.length }} results found</p>
+
+  <div class="rewards-grid">
+    <div class="card" *ngFor="let reward of filteredRewards">
+      <img [src]="reward.image" alt="{{ reward.name }}" />
+      <h4>{{ reward.name }}</h4>
+      <p>{{ reward.points }} Points</p>
+    </div>
+  </div>
+</div>
